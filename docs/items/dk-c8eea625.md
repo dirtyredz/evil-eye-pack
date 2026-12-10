@@ -2,8 +2,8 @@
 id: dk-c8eea625
 type: task
 created: 2026-11-01
-status: todo
-since: 2026-11-01
+status: dropped
+since: 2026-12-10
 area: mods
 priority: P3
 rank: zzzzzzzz

@@ -16,3 +16,5 @@ relates: []
 
 
 Push review 2026-11-01 (topology P2): tools/pack_test has 11 children (4 loose files, 7 folders). Fold recipe_json.cjs into checks/ or session/ and stage_runtime.cjs into session/. Supersedes the trigger in dk-063cfdb8.
+
+Folded from dk-063cfdb8: stage_runtime.cjs already moved to tools/server_stage/ (2ab35a6); only recipe_json.cjs remains to fold out of pack_test root.
