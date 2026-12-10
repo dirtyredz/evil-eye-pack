@@ -2,8 +2,8 @@
 id: dk-063cfdb8
 type: idea
 created: 2026-10-24
-status: todo
-since: 2026-10-24
+status: dropped
+since: 2026-12-10
 area:
 priority: P3
 rank: zzzzz
